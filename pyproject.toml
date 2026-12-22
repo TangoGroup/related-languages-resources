@@ -41,7 +41,7 @@ demo = [
 ]
 mt = [
     # 5.17 generated garbage for MADLAD-400 (T5); 5.19 is correct and clears the 5.x advisories.
-    "transformers>=5.19",
+    "transformers>=5.25.0",
     "torch>=2.3",
     "sentencepiece>=0.2",
 ]
